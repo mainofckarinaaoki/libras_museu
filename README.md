@@ -13,7 +13,7 @@ Configurar um Raspberry Pi dedicado à reprodução contínua de um vídeo do mo
 | Sistema operacional | Raspberry Pi OS Lite (sem desktop) |
 | Armazenamento de teste | microSD de 16 GB |
 | Player | VLC 3.0.24 (cvlc), versão observada no teste |
-| Usuário do sistema | `Definido durante a gravação do cartão pelo Raspberry Pi Imager` |
+| Usuário do sistema | Definido durante a gravação do cartão pelo Raspberry Pi Imager |
 | Vídeo local | `/opt/videos/video.mp4` |
 | Script | `/usr/local/bin/video-loop.sh` |
 | Serviço | `video-loop.service` |
